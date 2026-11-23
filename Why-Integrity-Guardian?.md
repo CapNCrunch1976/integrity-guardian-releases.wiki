@@ -1,6 +1,6 @@
 # Why I Built Integrity Guardian
 
-I used to move files between my work PC and my home PC so I could pick up where I left off. One day I copied my files before leaving the office. When I tried to recover them at home, I found that the copies were corrupted.
+I used to move files between my work PC and my home PC so I could pick up where I left off. One day I copied my files before leaving the office, and when I tried to recover them at home, I found that the copies were corrupted.
 
 After that, I wanted a way to check that a copy matched the original while I still had access to both. My first attempt was a pair of PowerShell 7 scripts on my desktop. I used Robocopy to copy the files and SHA-256 checksums to check them. I had one `.ps1` script for backup and another for recovery. The drive paths were different on my home and office PCs, so I had to adjust the scripts for each computer and keep track of which one to run.
 
